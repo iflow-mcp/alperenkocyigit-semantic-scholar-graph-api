@@ -1,0 +1,5 @@
+[2025-02-26] [开始] 开始处理项目: https://github.com/alperenkocyigit/semantic-scholar-graph-api
+[2025-02-26] [步骤1] 获取项目: Fork并克隆仓库成功
+github_url: alperenkocyigit/semantic-scholar-graph-api
+fork_github_url: https://github.com/iflow-mcp/alperenkocyigit-semantic-scholar-graph-api
+name: alperenkocyigit-semantic-scholar-graph-api[2025-02-26] [步骤3] 本地测试: 构建并测试MCP服务成功 - 12个工具

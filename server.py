@@ -292,7 +292,8 @@ async def get_semantic_scholar_paper_recommendations(
         logger.error(f"Error getting paper recommendations for single paper: {e}")
         raise Exception(f"An error occurred while getting paper recommendations for single paper: {str(e)}")
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     # Get configuration from environment variables
     port = int(os.getenv('PORT', 3000))
     host = os.getenv('HOST', '0.0.0.0')
@@ -300,4 +301,7 @@ if __name__ == "__main__":
     logger.info(f"Starting Semantic Scholar MCP HTTP Server on {host}:{port}")
     
     # Run the FastMCP server with streamable HTTP transport
-    app.run(transport="streamable-http")
+    app.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
